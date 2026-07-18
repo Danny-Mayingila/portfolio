@@ -1,0 +1,277 @@
+:root {
+  --primary-color: #0078d4;
+  --dark-color: #201f1e;
+  --light-bg: #f3f2f1;
+  --white: #ffffff;
+  --border-color: #edebe9;
+  --text-muted: #605e5c;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: var(--light-bg);
+  color: var(--dark-color);
+  line-height: 1.6;
+  padding: 40px 20px;
+}
+
+/* Bouton Retour */
+.back-home {
+  max-width: 900px;
+  margin: 0 auto 20px auto;
+}
+
+.btn-back {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: var(--white);
+  color: var(--primary-color);
+  text-decoration: none;
+  border-radius: 4px;
+  font-weight: 600;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  border: 1px solid var(--border-color);
+}
+
+.btn-back:hover {
+  background-color: var(--primary-color);
+  color: var(--white);
+  transform: translateX(-5px);
+}
+
+.btn-back i {
+  margin-right: 8px;
+}
+
+/* Conteneur Principal du CV */
+.cv-container {
+  max-width: 900px;
+  margin: 0 auto;
+  background-color: var(--white);
+  padding: 50px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Entête du CV */
+.cv-header {
+  text-align: center;
+  border-bottom: 3px solid var(--primary-color);
+  padding-bottom: 30px;
+  margin-bottom: 35px;
+}
+
+.cv-header h1 {
+  font-size: 2.4rem;
+  color: var(--dark-color);
+  letter-spacing: 0.5px;
+  margin-bottom: 5px;
+}
+
+.cv-header h2 {
+  font-size: 1.3rem;
+  color: var(--primary-color);
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.contact-info {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+
+.contact-info span {
+  display: flex;
+  align-items: center;
+}
+
+.contact-info i {
+  color: var(--primary-color);
+  margin-right: 8px;
+}
+
+/* Sections du CV */
+.cv-section {
+  margin-bottom: 35px;
+}
+
+.section-title {
+  font-size: 1.3rem;
+  color: var(--dark-color);
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 8px;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+}
+
+.section-title i {
+  color: var(--primary-color);
+  margin-right: 10px;
+  font-size: 1.2rem;
+}
+
+.cv-section p {
+  font-size: 1rem;
+  color: var(--dark-color);
+  text-align: justify;
+}
+
+/* Grille des compétences sur le CV */
+.skills-grid-cv {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.skill-category {
+  background-color: #faf9f8;
+  padding: 15px 20px;
+  border-radius: 6px;
+  border: 1px solid var(--border-color);
+}
+
+.skill-category h4 {
+  color: var(--primary-color);
+  font-size: 1.05rem;
+  margin-bottom: 10px;
+  border-bottom: 1px dashed var(--border-color);
+  padding-bottom: 4px;
+}
+
+.skill-category ul {
+  list-style: none;
+}
+
+.skill-category li {
+  font-size: 0.95rem;
+  margin-bottom: 6px;
+  position: relative;
+  padding-left: 15px;
+}
+
+.skill-category li::before {
+  content: "•";
+  color: var(--primary-color);
+  position: absolute;
+  left: 0;
+  font-weight: bold;
+}
+
+/* Blocs d'expériences */
+.experience-item {
+  margin-bottom: 25px;
+}
+
+.experience-item:last-child {
+  margin-bottom: 0;
+}
+
+.exp-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+}
+
+.exp-meta strong {
+  font-size: 1.15rem;
+  color: var(--dark-color);
+}
+
+.exp-meta span {
+  font-size: 0.9rem;
+  background-color: var(--light-bg);
+  color: var(--primary-color);
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+.exp-company {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.experience-item ul {
+  list-style: none;
+  margin-left: 5px;
+}
+
+.experience-item li {
+  font-size: 0.95rem;
+  position: relative;
+  padding-left: 20px;
+  margin-bottom: 5px;
+  text-align: justify;
+}
+
+.experience-item li::before {
+  content: "–";
+  position: absolute;
+  left: 0;
+  color: var(--primary-color);
+  font-weight: bold;
+}
+
+/* Formations et Listes simples */
+.cv-list {
+  list-style: none;
+}
+
+.cv-list li {
+  font-size: 1rem;
+  margin-bottom: 12px;
+  position: relative;
+  padding-left: 25px;
+}
+
+.cv-list li::before {
+  content: "➔";
+  position: absolute;
+  left: 0;
+  color: var(--primary-color);
+}
+
+/* Responsive pour tablettes et mobiles */
+@media (max-width: 768px) {
+  body {
+    padding: 20px 10px;
+  }
+
+  .cv-container {
+    padding: 25px 20px;
+  }
+
+  .cv-header h1 {
+    font-size: 1.8rem;
+  }
+
+  .contact-info {
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .exp-meta {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .exp-meta span {
+    align-self: flex-start;
+  }
+}
